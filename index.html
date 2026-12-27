@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Étoile - Accueil</title>
+
+  <!-- Bootstrap 4.6 (CSS) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <!-- Notre fichier CSS -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Barre de navigation simple -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">☕ Café Étoile</a>
+      <div>
+        <a class="nav-link d-inline text-white" href="index.html">Accueil</a>
+        <a class="nav-link d-inline text-white-50" href="menu.html">Menu</a>
+        <a class="nav-link d-inline text-white-50" href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Composant Bootstrap : Jumbotron -->
+  <div class="jumbotron text-center hero">
+    <div class="container">
+      <h1 class="display-4">Bienvenue au Café Étoile</h1>
+      <p class="lead">Un petit café chaleureux pour déguster de bonnes boissons et pâtisseries maison.</p>
+      <!-- Composant Bootstrap : Bouton -->
+      <a class="btn btn-warning btn-lg" href="menu.html">Voir le menu</a>
+    </div>
+  </div>
+
+  <div class="container my-4">
+
+    <!-- Composant Bootstrap : Alert -->
+    <div class="alert alert-warning text-center" role="alert">
+      <strong>Offre du jour :</strong> -20% sur tous les croissants jusqu'à 11h !
+    </div>
+
+    <!-- Composant Bootstrap : Carrousel -->
+    <div id="monCarrousel" class="carousel slide my-4" data-ride="carousel">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <div class="slide-box slide-1">
+            <h2>Café fraîchement moulu</h2>
+            <p>Préparé chaque matin avec passion.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="slide-box slide-2">
+            <h2>Pâtisseries artisanales</h2>
+            <p>Croissants, muffins et gâteaux faits maison.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="slide-box slide-3">
+            <h2>Ambiance calme et cosy</h2>
+            <p>Idéal pour réviser ou discuter entre amis.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Flèches du carrousel -->
+      <a class="carousel-control-prev" href="#monCarrousel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </a>
+      <a class="carousel-control-next" href="#monCarrousel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </a>
+    </div>
+
+    <!-- Composant Bootstrap : Card (3 cartes) -->
+    <h2 class="text-center mb-4">Pourquoi nous choisir ?</h2>
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <div class="card text-center h-100">
+          <div class="card-body">
+            <h5 class="card-title">Qualité</h5>
+            <p class="card-text">Des grains de café sélectionnés avec soin pour un goût unique.</p>
+            <a href="menu.html" class="btn btn-outline-dark btn-sm">Découvrir</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-3">
+        <div class="card text-center h-100">
+          <div class="card-body">
+            <h5 class="card-title">Fait maison</h5>
+            <p class="card-text">Nos pâtisseries sont cuites sur place tous les matins.</p>
+            <a href="menu.html" class="btn btn-outline-dark btn-sm">Voir les prix</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-3">
+        <div class="card text-center h-100">
+          <div class="card-body">
+            <h5 class="card-title"> Bien situé</h5>
+            <p class="card-text">En plein centre-ville, ouvert tous les jours de 8h à 21h.</p>
+            <a href="contact.html" class="btn btn-outline-dark btn-sm">Nous contacter</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Pied de page -->
+  <footer class="footer bg-dark text-white text-center py-3 mt-4">
+    <p class="mb-0">&copy; 2026 Café Étoile - Projet HTML, CSS &amp; Bootstrap</p>
+  </footer>
+
+  <!-- Scripts Bootstrap 4 (nécessaires pour le carrousel) -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
